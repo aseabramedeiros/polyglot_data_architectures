@@ -26,7 +26,7 @@ These dimensions support the separation of physical storage, logical representat
 The experimental studies explore complementary analytical workloads over social network data using the Hadoop–Spark ecosystem.
 
 <p align="center">
-  <img src="assets/social-network-computing.png" alt="Polyglot computing architecture for social network analytics" width="850">
+  <img src="assets/social-network-computing-white.png" alt="Polyglot computing architecture for social network analytics" width="850">
 </p>
 <p align="center"><em>Social network analytics through task-specific processing over a shared data foundation.</em></p>
 
